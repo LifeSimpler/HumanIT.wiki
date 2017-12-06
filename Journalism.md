@@ -1,0 +1,1 @@
+An overview of the current state and what we can propose to adapt them to the current realities.
