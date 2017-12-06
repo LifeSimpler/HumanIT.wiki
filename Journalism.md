@@ -32,3 +32,5 @@ QTA Sample
 
 Debate Tactics Sample
 ----------------------
+Baisse du chômage à mettre en rapport avec la hausse du CPAS.
+Nombre d'emplois créés => les mettres en équivalents temps-pleins pour permettre de comparer réellement.
