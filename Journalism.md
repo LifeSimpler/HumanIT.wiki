@@ -1,10 +1,10 @@
 An overview of the current state and what we can propose to adapt them to the current realities.
 
 Current state:
-Issue #1: Journalists complains about not having enough time/ressources to create content/pertinent news/research.
-Issue #2: Belga agency relay news and free/paid newspapers relay them without any fact checking.
-Issue #3: Political and business worlds knows that if they send a correctly written PR statement, it will be copy/pasted because of issue #1.
-Issue #4: Debates and pertinent questions are avoided to avoid political stars to be frustrated and not coming back for audience.
+- Issue #1: Journalists complains about not having enough time/ressources to create content/pertinent news/research.
+- Issue #2: Belga agency relay news and free/paid newspapers relay them without any fact checking.
+- Issue #3: Political and business worlds knows that if they send a correctly written PR statement, it will be copy/pasted because of issue #1.
+- Issue #4: Debates and pertinent questions are avoided to avoid political stars to be frustrated and not coming back for audience.
 
 Questions:
 - Who controls Belga and the choice of subjects.
@@ -24,13 +24,13 @@ The Tool would contains:
 
 Timeline Sample
 ---------------
-Nuclear: how it started, what is the budget allocated for creation, maintenance, ... 
-Educational system: How did we get there.
+- Nuclear: how it started, what is the budget allocated for creation, maintenance, ... 
+- Educational system: How did we get there.
 
 QTA Sample
 ------------
 
 Debate Tactics Sample
 ----------------------
-Baisse du chômage à mettre en rapport avec la hausse du CPAS.
-Nombre d'emplois créés => les mettres en équivalents temps-pleins pour permettre de comparer réellement.
+- Baisse du chômage à mettre en rapport avec la hausse du CPAS.
+- Nombre d'emplois créés => les mettres en équivalents temps-pleins pour permettre de comparer réellement.
