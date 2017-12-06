@@ -17,9 +17,18 @@ Context/History:
 
 Proposition: Creating a Wiki/FAQ-like system for journalists/anchors. Enabling them to get a full cover/timeline of the cases/people and pertinent questions related to subjects.
 
-The FAQ would contains:
-* Timelines
-* FAQ
+The Tool would contains:
+* Timelines: for recurring or long-term cases (nuclear in belgium, road works, region political situation, educational system, ...)
+* QTA: Questions to ask, in order to keep overview and get real answers. 
 * Answers to typical political (debater) comfort zone.
-* Questions to help having a real overview/answers.
 
+Timeline Sample
+---------------
+Nuclear: how it started, what is the budget allocated for creation, maintenance, ... 
+Educational system: How did we get there.
+
+QTA Sample
+------------
+
+Debate Tactics Sample
+----------------------
